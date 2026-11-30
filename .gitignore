@@ -12,10 +12,15 @@ dist/
 __pycache__/
 *.spec
 *.exe
+!releases/*.exe
 
 # Internal / generated material (public repo)
 original_pyc/
 src_raw/
 extracted/
+Output/
 *.docx
 *.xlsx
+
+# Tool folders
+.bob/

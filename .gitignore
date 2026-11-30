@@ -1,0 +1,21 @@
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Build output
+build/
+dist/
+__pycache__/
+*.spec
+*.exe
+
+# Internal / generated material (public repo)
+original_pyc/
+src_raw/
+extracted/
+*.docx
+*.xlsx
